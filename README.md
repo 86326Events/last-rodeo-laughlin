@@ -1,6 +1,6 @@
-# Last Rodeo LLC, Laughlin area
+# Last Rodeo Insurance, LLC, Laughlin area
 
-Website for Last Rodeo LLC (GEICO agent, office in Prescott, AZ) serving Laughlin, NV and nearby river towns: Laughlin, Bullhead City, Fort Mohave, Mohave Valley, Needles, Golden Valley, Searchlight, Cal-Nev-Ari.
+Website for Last Rodeo Insurance, LLC (GEICO agent, office in Prescott, AZ) serving Laughlin, NV and nearby river towns: Laughlin, Bullhead City, Fort Mohave, Mohave Valley, Needles, Golden Valley, Searchlight, Cal-Nev-Ari.
 
 - `index.html` is the homepage. Edit the `CONFIG` block near the bottom to change phone, email, hours, license numbers or the form endpoint.
 - `insurance-<town>.html` is one page per town.
