@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laughlin, NV Insurance | Last Rodeo LLC, GEICO Agent Licensed in Nevada</title>
+<meta name="claude:search" content="Website for Last Rodeo LLC, a GEICO agent licensed in Nevada, serving Laughlin, Bullhead City, Fort Mohave, Mohave Valley, Needles, Golden Valley, Searchlight and Cal-Nev-Ari by phone and online. Covers auto, motorcycle, RV, home, mobile home, renters and umbrella insurance, a comparison of Nevada, Arizona and California rules, a quote request form, town pages, local favorites, seasonal tips and live weather.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout concept: a river page. Deep-river masthead with a desert
+   sunset, sunset orange used only for actions and key numbers, snow-white neutrals elsewhere. */
+:root {
+  color-scheme: light;
+  --bg: #faf3e8;
+  --surface: #ffffff;
+  --ink: #17231f;
+  --muted: #55625d;
+  --line: #e6d9c4;
+  --peak: #0c3d49;
+  --peak-ink: #f4f8fb;
+  --peak-muted: #c3d3df;
+  --saddle: #f7a04b;
+  --saddle-ink: #2a1800;
+  --pine: #0d6472;
+  --soft: #e2f0f0;
+  --band: #f3e6d2;
+  --warn: #a23c14;
+  --display: "Bree Serif", Rockwell, Georgia, serif;
+  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gl: max(5vw, 16px, env(safe-area-inset-left, 0px));
+  --gr: max(5vw, 16px, env(safe-area-inset-right, 0px));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1a1e; --surface: #12272d; --ink: #edf3ef; --muted: #a8b8b1; --line: #21404a;
+    --peak: #08272f; --peak-ink: #f2f7fa; --peak-muted: #b3c6d4; --saddle: #f5b65a; --saddle-ink: #2a1800;
+    --pine: #7fd3da; --soft: #173640; --band: #0f2127; --warn: #f4a37a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1a1e; --surface: #12272d; --ink: #edf3ef; --muted: #a8b8b1; --line: #21404a;
+  --peak: #08272f; --peak-ink: #f2f7fa; --peak-muted: #b3c6d4; --saddle: #f5b65a; --saddle-ink: #2a1800;
+  --pine: #7fd3da; --soft: #173640; --band: #0f2127; --warn: #f4a37a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.6 var(--body); -webkit-text-size-adjust: 100%; }
+a { color: var(--pine); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--saddle); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 6.5vw, 3.9rem); font-weight: 400; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 400; color: var(--pine); }
+h3 { font-size: 1.22rem; font-weight: 400; }
+p { margin: 0; }
+.muted { color: var(--muted); }
+.wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-left: var(--gl); padding-right: var(--gr); }
+.eyebrow { font: 700 .95rem/1.2 var(--body); color: var(--saddle); }
+.sec .eyebrow { color: var(--warn); }
+
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--peak); }
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--peak); color: var(--peak-ink); border-bottom: 1px solid rgba(255,255,255,.1); }
+.bar { display: flex; align-items: center; gap: .75rem 1.5rem; padding-block: .65rem; flex-wrap: wrap; }
+.brand { display: flex; flex-direction: column; text-decoration: none; color: var(--peak-ink); line-height: 1.1; }
+.brand b { font: 400 1.35rem var(--display); }
+.brand span { font-size: .74rem; color: var(--peak-muted); letter-spacing: .04em; }
+.nav { display: flex; gap: .15rem; overflow-x: auto; flex: 1 1 300px; min-width: 0; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a { color: var(--peak-muted); text-decoration: none; padding: .45rem .7rem; border-radius: 999px; font-weight: 500; font-size: .92rem; white-space: nowrap; }
+.nav a:hover { color: var(--peak-ink); background: rgba(255,255,255,.09); }
+@media (min-width: 860px) { .nav a:first-child { margin-left: auto; } }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; font: 600 1rem var(--body); padding: .8rem 1.3rem; border-radius: 10px; border: 1px solid transparent; background: var(--saddle); color: var(--saddle-ink); text-decoration: none; cursor: pointer; }
+.btn:hover { filter: brightness(1.07); }
+.btn.alt { background: transparent; color: var(--peak-ink); border-color: rgba(255,255,255,.4); }
+.btn.line { background: transparent; color: var(--pine); border-color: var(--line); }
+
+/* hero */
+.hero { position: relative; overflow: hidden; color: var(--peak-ink); background: linear-gradient(#0a2c3a, #17596a 45%, #d9713f 88%); }
+.hero .scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hero .wrap { position: relative; }
+.hero .wrap { padding-block: 2.5rem clamp(10rem, 24vw, 16rem); display: grid; gap: 1.25rem; }
+@media (min-width: 900px) { .hero .wrap { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; column-gap: 3rem; } }
+.hl { display: grid; gap: 1.25rem; min-width: 0; }
+.wx { background: rgba(6,34,42,.78); backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; padding: 1.2rem 1.3rem; display: grid; gap: .8rem; min-width: 0; align-self: start; }
+.wx-date { font: 400 1.6rem/1.1 var(--display); }
+.wx-now { display: flex; gap: 1rem; align-items: center; }
+.wx-now b { font: 400 3rem/1 var(--display); color: var(--saddle); }
+.wx-now span { color: var(--peak-ink); font-weight: 600; }
+.wx-next { display: grid; gap: .45rem; margin: 0; padding: 0; list-style: none; }
+.wx-next li { display: flex; gap: .75rem; align-items: baseline; border-top: 1px solid rgba(255,255,255,.15); padding-top: .45rem; font-size: .95rem; color: var(--peak-muted); }
+.wx-next li b { min-width: 3rem; font: 400 1.25rem var(--display); color: var(--peak-ink); }
+.wx-alert { background: #b4232a; color: #fff; border-radius: 10px; padding: .6rem .8rem; font-weight: 600; font-size: .95rem; }
+.wx-tip { background: var(--saddle); color: var(--saddle-ink); border-radius: 10px; padding: .6rem .8rem; font-size: .93rem; }
+.wx-tip a, .wx-alert a { color: inherit; }
+.wx-note { color: var(--peak-muted); font-size: .92rem; }
+.wx-src { color: var(--peak-muted); font-size: .85rem; }
+.hero h1 { margin-top: .5rem; max-width: 17ch; text-shadow: 0 2px 0 rgba(0,0,0,.25); }
+.hero .lede { color: var(--peak-muted); font-size: 1.12rem; max-width: 38rem; }
+.open { display: inline-flex; flex-wrap: wrap; gap: .25rem .6rem; align-items: baseline; width: fit-content; max-width: 100%; background: var(--saddle); color: var(--saddle-ink); padding: .55rem .9rem; border-radius: 8px; font-size: 1rem; }
+.open b { font: 400 1.15rem var(--display); }
+.cta { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: .5rem; }
+.states { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .5rem; }
+.states span { font: 600 .8rem/1 var(--body); letter-spacing: .06em; border: 1px solid rgba(255,255,255,.3); padding: .4rem .6rem; border-radius: 6px; color: var(--peak-ink); }
+.ridge { display: block; width: 100%; height: auto; margin-top: 1rem; }
+.ridge .far { fill: #2a4c68; } .ridge .mid { fill: #35607f; } .ridge .near { fill: var(--bg); }
+:root[data-theme="dark"] .ridge .far, :root:not([data-theme="light"]) .ridge .far { fill: #16293a; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .ridge .far { fill: #2a4c68; } }
+
+.sec { padding-block: 3rem; }
+.sec + .sec { border-top: 0; }
+.sec:nth-of-type(even) { background: var(--band); }
+.head { margin-bottom: 1.5rem; max-width: 40rem; }
+.head h2 { margin-top: .6rem; }
+.head p { color: var(--muted); margin-top: .6rem; }
+
+.groups { display: grid; gap: 1.5rem; }
+@media (min-width: 860px) { .groups { grid-template-columns: 1fr 1fr; } }
+.group { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; }
+.group h3 { margin-bottom: .25rem; }
+.group > p { color: var(--muted); font-size: .94rem; margin-bottom: .75rem; }
+.items { list-style: none; margin: 0; padding: 0; display: grid; }
+.items li { display: grid; gap: .15rem; padding: .75rem 0; border-top: 1px solid var(--line); }
+.items b { font-weight: 600; }
+.items span { color: var(--muted); font-size: .92rem; }
+.tag { display: inline-block; font: 600 .68rem/1 var(--body); text-transform: uppercase; letter-spacing: .08em; background: var(--soft); color: var(--ink); padding: .28rem .45rem; border-radius: 4px; margin-left: .4rem; vertical-align: middle; }
+
+.cols { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.pt { border-top: 3px solid var(--saddle); padding-top: .9rem; }
+.pt h3 { margin-bottom: .4rem; }
+.pt p { color: var(--muted); }
+
+.local { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.local li { display: grid; gap: .2rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+@media (min-width: 760px) { .local li { grid-template-columns: 14rem 1fr; gap: 1.5rem; } }
+.local b { font: 400 1.15rem var(--display); }
+.local p { color: var(--muted); }
+.fine { font-size: .88rem; color: var(--muted); margin-top: 1rem; }
+
+.steps { display: grid; gap: 1rem; counter-reset: s; padding: 0; list-style: none; margin: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.steps li { counter-increment: s; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem; }
+.steps li::before { content: counter(s); font: 400 1.7rem var(--display); color: var(--saddle); display: block; }
+.steps b { display: block; margin: .2rem 0; }
+.steps span { color: var(--muted); font-size: .94rem; }
+
+/* form */
+.quote { display: grid; gap: 2rem; }
+@media (min-width: 900px) { .quote { grid-template-columns: 1fr 1.2fr; align-items: start; } }
+form.q { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; display: grid; gap: 1rem; }
+.fld { display: grid; gap: .35rem; min-width: 0; }
+.fld label, legend { font-weight: 600; font-size: .92rem; }
+input[type=text], input[type=email], input[type=tel], select, textarea { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: .65rem .8rem; }
+textarea { min-height: 5.5rem; resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.checks { display: grid; gap: .4rem .75rem; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); margin-top: .5rem; }
+.checks label { display: flex; align-items: center; gap: .5rem; font-weight: 400; font-size: .95rem; }
+.checks input { width: 1.05rem; height: 1.05rem; accent-color: var(--pine); }
+.row2 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+.err { color: var(--warn); font-size: .9rem; min-height: 1.2em; }
+.result { background: var(--soft); border-radius: 10px; padding: 1rem; display: grid; gap: .6rem; }
+.result pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .88rem/1.5 var(--body); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .75rem; }
+.contact-card { background: var(--peak); color: var(--peak-ink); border-radius: 14px; padding: 1.5rem; display: grid; gap: .9rem; }
+.contact-card h3 { color: var(--peak-ink); }
+.contact-card p, .contact-card li { color: var(--peak-muted); }
+.contact-card a { color: var(--saddle); }
+.contact-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .4rem; }
+.contact-card b { color: var(--peak-ink); }
+.owner { border: 1px dashed var(--saddle); border-radius: 8px; padding: .6rem .8rem; font-size: .88rem; color: var(--peak-muted); }
+
+details.faq { border-top: 1px solid var(--line); padding: 1rem 0; }
+details.faq:last-of-type { border-bottom: 1px solid var(--line); }
+details.faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+details.faq summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--pine); }
+details.faq[open] summary::after { content: "–"; }
+details.faq p { margin-top: .6rem; color: var(--muted); max-width: 46rem; }
+
+/* towns */
+.towns { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); }
+.towns a { display: grid; gap: .3rem; height: 100%; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--saddle); border-radius: 14px; padding: 1rem 1.1rem; color: var(--ink); text-decoration: none; }
+.towns a:hover { border-color: var(--pine); border-top-color: var(--saddle); }
+.towns b { font: 400 1.3rem/1.15 var(--display); }
+.towns span { color: var(--muted); font-size: .94rem; }
+.towns em { font-style: normal; font-weight: 600; color: var(--pine); font-size: .92rem; margin-top: .2rem; }
+/* local favorites */
+.fun { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.spot { background: var(--surface); border-radius: 18px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; box-shadow: 0 5px 0 var(--line); }
+.spot svg { display: block; width: 100%; height: auto; }
+.spot div { padding: .9rem 1.1rem 1.15rem; display: grid; gap: .4rem; align-content: start; }
+.spot h3 { font-size: 1.3rem; }
+.spot p { color: var(--muted); font-size: .95rem; }
+.spot .tip { color: var(--ink); font-size: .92rem; background: var(--soft); border-radius: 10px; padding: .55rem .7rem; }
+.spot .tip b { color: var(--pine); }
+/* seasons */
+.tabs { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.tabs button { font: 600 1rem var(--body); min-height: 44px; padding: .5rem 1rem; border-radius: 999px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; display: inline-flex; gap: .5rem; align-items: center; }
+.tabs button[aria-selected="true"] { background: var(--peak); border-color: var(--peak); color: var(--peak-ink); }
+.tabs button small { font-weight: 500; opacity: .75; }
+.season { display: grid; gap: 1.25rem; }
+@media (min-width: 900px) { .season { grid-template-columns: 15rem 1fr 1fr; align-items: start; } }
+.season .pic { border-radius: 18px; overflow: hidden; }
+.season .pic svg { display: block; width: 100%; height: auto; }
+.season .pic p { background: var(--peak); color: var(--peak-ink); padding: .8rem 1rem; font-size: .95rem; }
+.tipcol { background: var(--surface); border-radius: 16px; padding: 1.1rem 1.25rem; border: 1px solid var(--line); }
+.tipcol h3 { margin-bottom: .5rem; color: var(--pine); }
+.tipcol ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .6rem; }
+.tipcol li::marker { color: var(--saddle); }
+.tipcol b { font-weight: 700; }
+/* weekend emphasis */
+.satbar { background: var(--saddle); color: var(--saddle-ink); text-align: center; font-weight: 700; padding: .5rem var(--gr) .5rem var(--gl); font-size: .98rem; }
+.satbar a { color: var(--saddle-ink); }
+.hero .open { font-size: 1.05rem; padding: .7rem 1rem; gap: .35rem .8rem; align-items: center; box-shadow: 0 4px 0 rgba(0,0,0,.25); }
+.hero .open b { font-size: 1.45rem; }
+.status { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; color: var(--peak-ink); }
+.status i { width: .7rem; height: .7rem; border-radius: 50%; background: #9fb4c4; display: inline-block; }
+.status.on i { background: #5fe0a0; box-shadow: 0 0 0 4px rgba(95,224,160,.25); }
+.weekend { background: var(--saddle); color: var(--saddle-ink); }
+.weekend .wrap { display: grid; gap: 1.75rem; padding-block: 2.75rem; align-items: center; }
+@media (min-width: 880px) { .weekend .wrap { grid-template-columns: 15rem 1fr 22rem; } }
+.weekend h2 { color: var(--saddle-ink); font-size: clamp(2rem, 5vw, 3rem); }
+.weekend p { font-size: 1.08rem; margin-top: .6rem; max-width: 34rem; }
+.weekend .btns { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.1rem; }
+.weekend .btn { background: var(--peak); color: var(--peak-ink); }
+.weekend .btn.ghost { background: transparent; color: var(--saddle-ink); border-color: var(--saddle-ink); }
+.week { list-style: none; margin: 0; padding: .5rem; background: rgba(255,255,255,.55); border-radius: 16px; display: grid; gap: .2rem; }
+.week li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem .8rem; border-radius: 10px; font-size: .98rem; }
+.week li.sat { background: var(--peak); color: var(--peak-ink); font-weight: 700; font-size: 1.08rem; }
+.week li.today { outline: 2px solid var(--saddle-ink); }
+.week li.closed { opacity: .65; }
+.cal svg { display: block; width: 100%; max-width: 15rem; height: auto; }
+footer { background: var(--peak); color: var(--peak-muted); padding-block: 2rem; font-size: .86rem; }
+footer .wrap { display: grid; gap: .8rem; }
+footer b { color: var(--peak-ink); }
+footer p { max-width: 60rem; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.hero .lede { color: #e4eef0; }
+.scrim { position: absolute; inset: 0; background: linear-gradient(rgba(7,34,43,.72) 45%, rgba(7,34,43,0) 88%); }
+.states3 { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 14px; overflow: hidden; }
+.states3 th, .states3 td { text-align: left; padding: .85rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.states3 tr:last-child > * { border-bottom: 0; }
+.states3 thead th { background: var(--peak); color: var(--peak-ink); font: 400 1.15rem var(--display); }
+.states3 tbody th { font-weight: 600; }
+@media (max-width: 620px) { .states3 thead { display: none; } .states3, .states3 tbody, .states3 tr, .states3 th, .states3 td { display: block; } .states3 tr { border-bottom: 1px solid var(--line); padding: .8rem 1rem; } .states3 tr:last-child { border-bottom: 0; } .states3 th, .states3 td { border: 0; padding: .15rem 0; } .states3 td { display: flex; gap: .75rem; } .states3 td::before { content: attr(data-l); flex: 0 0 5.6rem; color: var(--muted); } }
+.checks label { min-height: 32px; }
+html { scroll-padding-top: 90px; }
+.hero .wrap { padding-bottom: clamp(13rem, 27vw, 20rem); }
+@media (max-width: 700px) { .bar { gap: .35rem .75rem; justify-content: space-between; } .brand { flex: 1 1 0; min-width: 0; } .bar .btn { padding: .65rem .8rem; font-size: .92rem; } .nav { order: 3; flex: 1 0 100%; } .nav a:first-child { padding-left: 0; } html { scroll-padding-top: 130px; } }
+.tz { font-size: .95rem !important; font-weight: 600; }
+</style>
+
+<meta name="description" content="Last Rodeo LLC is a GEICO Exclusive Agent licensed in Nevada, serving Laughlin, Bullhead City, Fort Mohave, Needles and the Colorado River towns by phone. Auto, motorcycle, RV and mobile home insurance. Open Saturdays. Call (928) 227-9850.">
+<meta property="og:type" content="website"><meta property="og:title" content="Last Rodeo LLC · Laughlin, Nevada insurance"><meta property="og:description" content="Last Rodeo LLC is a GEICO Exclusive Agent licensed in Nevada, serving Laughlin, Bullhead City, Fort Mohave, Needles and the Colorado River towns by phone. Auto, motorcycle, RV and mobile home insurance. Open Saturdays. Call (928) 227-9850."><meta property="og:url" content="https://86326events.github.io/last-rodeo-laughlin/">
+<link rel="canonical" href="https://86326events.github.io/last-rodeo-laughlin/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "InsuranceAgency", "@id": "https://prescottinsuranceagent.com/#agency", "name": "Last Rodeo LLC", "alternateName": "Last Rodeo LLC, GEICO Exclusive Agent serving Laughlin, Nevada", "url": "https://86326events.github.io/last-rodeo-laughlin/", "telephone": "(928) 227-9850", "email": "prescott@geico.com", "description": "GEICO agent licensed in Nevada, Arizona and California, serving Laughlin and the Colorado River towns by phone, email and online from its Prescott, Arizona office. Auto, motorcycle, RV, motorhome, mobile home, home, renters, classic car and umbrella insurance through GEICO and partner carriers.", "address": {"@type": "PostalAddress", "streetAddress": "1046 Willow Creek Road", "postalCode": "86301", "addressLocality": "Prescott", "addressRegion": "AZ", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 34.5636, "longitude": -112.4783}, "areaServed": [{"@type": "Place", "name": "Laughlin, NV"}, {"@type": "Place", "name": "Bullhead City, AZ"}, {"@type": "Place", "name": "Fort Mohave, AZ"}, {"@type": "Place", "name": "Mohave Valley, AZ"}, {"@type": "Place", "name": "Needles, CA"}, {"@type": "Place", "name": "Golden Valley, AZ"}, {"@type": "Place", "name": "Searchlight, NV"}, {"@type": "Place", "name": "Cal-Nev-Ari, NV"}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "15:00"}], "knowsAbout": ["Auto insurance", "Motorcycle insurance", "RV insurance", "Motorhome insurance", "Mobile home insurance", "Homeowners insurance", "Renters insurance", "Classic car insurance", "Umbrella insurance"], "sameAs": ["https://prescottinsuranceagent.com/", "https://flagstaffhomeinsurance.com/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you have an office in Laughlin?", "acceptedAnswer": {"@type": "Answer", "text": "Our office is in Prescott, Arizona. We’re licensed in Nevada and serve Laughlin and the river towns by phone, email and online quotes, so you can take care of everything from home."}}, {"@type": "Question", "name": "Are you open on weekends?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We’re open every Saturday from 10 AM to 3 PM, and Monday through Friday from 9 AM to 5 PM, Arizona time. In winter Nevada is one hour behind Arizona. In summer the clocks match. We’re closed Sundays."}}, {"@type": "Question", "name": "I live in Arizona and work in Laughlin. Which state do I insure in?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the state where your vehicle is registered and kept overnight. We’re licensed on both sides of the river, so call us and we’ll sort it out."}}, {"@type": "Question", "name": "I’m here for the winter. Do I need a Nevada policy?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how long you stay, where your vehicle is registered and what your current insurer allows. Bring us the details and check the Nevada DMV’s residency rules before you change anything."}}, {"@type": "Question", "name": "Is Last Rodeo the same as GEICO?", "acceptedAnswer": {"@type": "Answer", "text": "Last Rodeo LLC is a local insurance agency that writes GEICO policies and policies from other carriers. GEICO and our other carriers are separate companies, and each policy is issued by the carrier you choose."}}, {"@type": "Question", "name": "What can you insure?", "acceptedAnswer": {"@type": "Answer", "text": "Auto through GEICO. Motorcycle, RV and motorhome through GEICO and partner carriers. Homeowners, mobile home, renters and classic car through partner carriers, including Travelers, Foremost, Assurant and American Modern. We can also write umbrella policies, and you can quote boats online through our GEICO link."}}, {"@type": "Question", "name": "Can I bundle my policies?", "acceptedAnswer": {"@type": "Answer", "text": "Often there are discounts for having more than one policy, but they vary by carrier, product and state. We’ll tell you what’s available when we quote."}}, {"@type": "Question", "name": "How much will I pay?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your vehicles, home, driving and claims history, location, coverage limits and the carrier. We can’t give a price before we’ve looked at your details."}}, {"@type": "Question", "name": "Do I have to switch from my current insurer?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can ask for a quote or a policy review with no commitment, and keep what you have."}}]}</script>
+</head>
+<body>
+<p class="satbar">Open Saturdays 10 AM to 3 PM Arizona time. <a href="#quote" id="satbar-call">Call us</a> to work with an agent.</p>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><b>Last Rodeo LLC</b><span>GEICO Exclusive Agent · Serving Laughlin, NV</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#coverage">Coverage</a>
+      <a href="#towns">Towns we serve</a>
+      <a href="#rules">Three-state rules</a>
+      <a href="#fun">Local favorites</a>
+      <a href="#seasons">Seasonal tips</a>
+      <a href="#quote">Get a quote</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" id="phone-top" href="tel:+19282279850">Call (928) 227-9850</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <svg class="scene" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><defs><linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0854c"/><stop offset=".35" stop-color="#1f7482"/><stop offset="1" stop-color="#0c3d49"/></linearGradient></defs><circle cx="690" cy="432" r="54" fill="#ffd592"/><path d="M0 452 L90 398 L150 420 L250 366 L330 412 L420 384 L520 436 L640 412 L760 440 L850 392 L940 420 L1040 362 L1120 404 L1200 380 V600 H0Z" fill="#a44f3b"/><path d="M0 484 L120 446 L230 470 L360 440 L500 478 L700 462 L880 484 L1010 440 L1200 470 V600 H0Z" fill="#6f3839"/><rect x="70" y="398" width="78" height="106" fill="#143f4a"/><rect x="79" y="410" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="94" y="410" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="109" y="410" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="124" y="410" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="79" y="426" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="94" y="426" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="109" y="426" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="124" y="426" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="79" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="94" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="109" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="124" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="79" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="94" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="109" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="124" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="79" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="94" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="109" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="124" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="162" y="430" width="62" height="74" fill="#1a4a55"/><rect x="171" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="186" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="201" y="442" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="171" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="186" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="201" y="458" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="171" y="474" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="186" y="474" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="201" y="474" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="171" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="186" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="201" y="490" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="262" y="384" width="66" height="120" fill="#113843"/><rect x="271" y="412" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="286" y="412" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="301" y="412" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="316" y="412" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="271" y="428" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="286" y="428" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="301" y="428" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="316" y="428" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="271" y="444" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="286" y="444" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="301" y="444" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="316" y="444" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="271" y="460" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="286" y="460" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="301" y="460" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="316" y="460" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="271" y="492" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="286" y="492" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="301" y="492" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="316" y="492" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="344" y="440" width="84" height="64" fill="#1a4a55"/><rect x="353" y="452" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="368" y="452" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="383" y="452" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="398" y="452" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="413" y="452" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="353" y="484" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="368" y="484" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="383" y="484" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="398" y="484" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="413" y="484" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="444" y="418" width="54" height="86" fill="#143f4a"/><rect x="453" y="430" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="468" y="430" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="483" y="430" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="453" y="446" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="468" y="446" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="483" y="446" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="453" y="462" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="468" y="462" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="483" y="462" width="7" height="7" fill="#ffd98f" opacity=".9"/><rect x="0" y="500" width="540" height="9" fill="#0a2a32"/><rect x="0" y="507" width="1200" height="93" fill="url(#riv)"/><g fill="#0a2a32"><rect x="540" y="482" width="660" height="10"/><rect x="540" y="474" width="660" height="3"/><rect x="600" y="490" width="13" height="34"/><rect x="695" y="490" width="13" height="34"/><rect x="790" y="490" width="13" height="34"/><rect x="885" y="490" width="13" height="34"/><rect x="980" y="490" width="13" height="34"/><rect x="1075" y="490" width="13" height="34"/><rect x="1170" y="490" width="13" height="34"/></g><g fill="#ffd592" opacity=".7"><rect x="655" y="534" width="72" height="4" rx="2"/><rect x="668" y="550" width="46" height="4" rx="2"/><rect x="678" y="566" width="26" height="4" rx="2"/><rect x="90" y="526" width="40" height="3"/><rect x="280" y="530" width="30" height="3"/><rect x="380" y="522" width="34" height="3"/></g><g transform="translate(40 506) scale(0.9)"><path d="M-3 0 Q3 -40 -1 -74 L4 -74 Q8 -40 4 0Z" fill="#0a2a32"/><g fill="none" stroke="#0a2a32" stroke-width="7" stroke-linecap="round"><path d="M1 -73 Q-20 -94 -38 -70"/><path d="M1 -73 Q-14 -104 -32 -98"/><path d="M1 -73 Q22 -94 40 -70"/><path d="M1 -73 Q16 -104 34 -98"/></g></g><g transform="translate(244 506) scale(0.75)"><path d="M-3 0 Q3 -40 -1 -74 L4 -74 Q8 -40 4 0Z" fill="#0a2a32"/><g fill="none" stroke="#0a2a32" stroke-width="7" stroke-linecap="round"><path d="M1 -73 Q-20 -94 -38 -70"/><path d="M1 -73 Q-14 -104 -32 -98"/><path d="M1 -73 Q22 -94 40 -70"/><path d="M1 -73 Q16 -104 34 -98"/></g></g><g transform="translate(516 506) scale(0.95)"><path d="M-3 0 Q3 -40 -1 -74 L4 -74 Q8 -40 4 0Z" fill="#0a2a32"/><g fill="none" stroke="#0a2a32" stroke-width="7" stroke-linecap="round"><path d="M1 -73 Q-20 -94 -38 -70"/><path d="M1 -73 Q-14 -104 -32 -98"/><path d="M1 -73 Q22 -94 40 -70"/><path d="M1 -73 Q16 -104 34 -98"/></g></g><path d="M820 552 H930 L914 570 H834Z" fill="#fff3dd"/><path d="M846 552 L856 538 H894 L902 552Z" fill="#0a2a32"/></svg><div class="scrim"></div>
+  <div class="wrap">
+   <div class="hl">
+    <span class="eyebrow">Laughlin, Nevada · On the Colorado River</span>
+    <h1>Insurance for both sides of the river.</h1>
+    <p class="lede">Auto, motorcycle, RV, home, mobile home and more for Laughlin, Bullhead City, Fort Mohave, Needles and the desert towns around them. One agency, licensed in Nevada, Arizona and California, that writes for GEICO and several other carriers. You get a real person by phone.</p>
+    <p class="open"><b>Open Saturdays 10 to 3</b><span>Plus Monday to Friday, 9 to 5, Arizona time</span></p>
+    <p class="status" id="status"><i></i><span></span></p>
+    <div class="cta"><a class="btn" href="https://sales.geico.com/?POL_soaCode=55006&amp;POL_sobCode=90548&amp;POL_gfrNameFirst=Brian&amp;POL_gfrNameLast=Creuz&amp;POL_gfrPhoneNum=928-227-9850&amp;POL_gfrPicture=brian-creuz.jpg&amp;GENINFO_currentPageName=entry" target="_blank" rel="noopener">Get an online quote</a><a class="btn alt" href="#quote">Request a quote</a><a class="btn alt" href="#coverage">See what we write</a></div>
+    <div class="states" aria-label="Licensed states"><span>NV</span><span>AZ</span><span>CA</span><span>TX</span><em style="align-self:center;font-style:normal;color:var(--peak-muted);font-size:.88rem;margin-left:.3rem">Licensed in these four states</em></div>
+   </div>
+   <aside class="wx" id="wx" aria-label="Laughlin weather">
+    <span class="eyebrow">Laughlin weather</span>
+    <div class="wx-date" id="wx-date"></div>
+    <div id="wx-body"><p class="wx-note">Loading the National Weather Service forecast…</p></div>
+    <a class="wx-src" href="https://forecast.weather.gov/MapClick.php?lat=35.1678&amp;lon=-114.573" target="_blank" rel="noopener">Full forecast from the National Weather Service ↗</a>
+   </aside>
+  </div>
+
+</section>
+
+<section class="weekend" id="weekend">
+  <div class="wrap">
+    <div class="cal"><svg viewBox="0 0 240 220" role="img" aria-label="Calendar showing Saturday, 10 to 3"><rect x="10" y="26" width="220" height="186" rx="22" fill="#fffaf0"/><rect x="10" y="26" width="220" height="56" rx="22" fill="#0c3d49"/><rect x="10" y="60" width="220" height="22" fill="#0c3d49"/><rect x="58" y="10" width="14" height="36" rx="7" fill="#2a1800"/><rect x="168" y="10" width="14" height="36" rx="7" fill="#2a1800"/><text x="120" y="66" text-anchor="middle" font-family="Bree Serif, Georgia, serif" font-size="30" fill="#f4f8fb">Saturday</text><text x="120" y="150" text-anchor="middle" font-family="Bree Serif, Georgia, serif" font-size="62" fill="#0c3d49">10–3</text><text x="120" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#9a3412">Call us</text></svg></div>
+    <div>
+      <h2>Busy all week? Call us on Saturday.</h2>
+      <p>Most insurance offices close for the weekend. We're open every Saturday from 10 AM to 3 PM, so you can call and go over your coverage on your day off, with no need to squeeze it into a work break.</p>
+      <p class="tz" id="tz-note"></p>
+      <div class="btns"><a class="btn" href="#quote" id="weekend-call">Call the office</a><a class="btn ghost" href="#quote">Request a quote</a></div>
+    </div>
+    <ul class="week" id="week" aria-label="Office hours"></ul>
+  </div>
+</section>
+
+<section class="sec" id="coverage">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">What we write</span><h2>Coverage for the way you live and travel</h2>
+      <p>Auto through GEICO. Motorcycle, RV and motorhome through GEICO and our partner carriers. Homes, renters and classic cars through our partner carriers. Umbrella policies to sit on top of it all.</p></div>
+    <div class="groups">
+      <div class="group">
+        <h3>Vehicles</h3><p>For daily drivers, road trips and weekend rides.</p>
+        <ul class="items">
+          <li><b>Auto <span class="tag">GEICO</span></b><span>Cars, trucks and SUVs, for resort workers, bridge commuters, families and retirees.</span></li>
+          <li><b>Motorcycle <span class="tag">GEICO</span><span class="tag">Partner carriers</span></b><span>For riders headed to Oatman, Route 66 and the open desert highways.</span></li>
+          <li><b>RV <span class="tag">GEICO</span><span class="tag">Partner carriers</span></b><span>Travel trailers, fifth wheels and toy haulers, parked for the winter or out on the road.</span></li>
+          <li><b>Motorhome <span class="tag">GEICO</span><span class="tag">Partner carriers</span></b><span>Class A, B and C motorhomes, for snowbirds, weekenders and full-timers.</span></li>
+          <li><b>Boat and jet ski <span class="tag">GEICO</span></b><span>For river and lake days. <a href="https://sales.geico.com/?POL_soaCode=55006&amp;POL_sobCode=90548&amp;POL_gfrNameFirst=Brian&amp;POL_gfrNameLast=Creuz&amp;POL_gfrPhoneNum=928-227-9850&amp;POL_gfrPicture=brian-creuz.jpg&amp;GENINFO_currentPageName=entry" target="_blank" rel="noopener">Quote boats online</a> through our GEICO link.</span></li>
+          <li><b>Classic car <span class="tag">Partner carriers</span></b><span>Collector and show cars, written for how they are actually used.</span></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Home &amp; protection</h3><p>For owners, renters and anyone with something to protect.</p>
+        <ul class="items">
+          <li><b>Homeowners <span class="tag">Partner carriers</span></b><span>Houses and condos, lived in year-round or for the season.</span></li>
+          <li><b>Mobile home <span class="tag">Partner carriers</span></b><span>For manufactured and mobile homes, in parks or on their own land, on either side of the river.</span></li>
+          <li><b>Renters <span class="tag">Partner carriers</span></b><span>Low-cost protection for your belongings and liability.</span></li>
+          <li><b>Umbrella</b><span>Extra liability limits above your auto and home policies.</span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:18px"><b>Towns we serve:</b> <a href="insurance-laughlin-nv.html">Laughlin</a> · <a href="insurance-bullhead-city-az.html">Bullhead City</a> · <a href="insurance-fort-mohave-az.html">Fort Mohave</a> · <a href="insurance-mohave-valley-az.html">Mohave Valley</a> · <a href="insurance-needles-ca.html">Needles</a> · <a href="insurance-golden-valley-az.html">Golden Valley</a> · <a href="insurance-searchlight-nv.html">Searchlight</a> · <a href="insurance-cal-nev-ari-nv.html">Cal-Nev-Ari</a></p>
+    <p class="fine">Partner carriers include Travelers, Foremost, Assurant and American Modern. Which carrier fits depends on the product, your state and underwriting.</p>
+  </div>
+</section>
+
+
+<section class="sec" id="towns">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Towns we serve</span><h2>Three states, one river community</h2>
+      <p>We serve all of these towns by phone, email and online, so there’s no drive to an office. Pick yours for local driving and coverage notes.</p></div>
+    <ul class="towns"><li><a href="insurance-laughlin-nv.html"><b>Laughlin, NV</b><span>Resorts, river and Casino Drive</span><em>Insurance in Laughlin →</em></a></li><li><a href="insurance-bullhead-city-az.html"><b>Bullhead City, AZ</b><span>Across the bridge in Arizona</span><em>Insurance in Bullhead City →</em></a></li><li><a href="insurance-fort-mohave-az.html"><b>Fort Mohave, AZ</b><span>Growing community on Highway 95</span><em>Insurance in Fort Mohave →</em></a></li><li><a href="insurance-mohave-valley-az.html"><b>Mohave Valley, AZ</b><span>Farm fields and open lots by the river</span><em>Insurance in Mohave Valley →</em></a></li><li><a href="insurance-needles-ca.html"><b>Needles, CA</b><span>Route 66 and I-40 in California</span><em>Insurance in Needles →</em></a></li><li><a href="insurance-golden-valley-az.html"><b>Golden Valley, AZ</b><span>Desert acreage on State Route 68</span><em>Insurance in Golden Valley →</em></a></li><li><a href="insurance-searchlight-nv.html"><b>Searchlight, NV</b><span>Historic mining town on US 95</span><em>Insurance in Searchlight →</em></a></li><li><a href="insurance-cal-nev-ari-nv.html"><b>Cal-Nev-Ari, NV</b><span>Desert airpark community on US 95</span><em>Insurance in Cal-Nev-Ari →</em></a></li></ul>
+    <p class="fine">Don’t see your town? We’re licensed across Nevada, Arizona and California, so just give us a call.</p>
+  </div>
+</section>
+
+<section class="sec" id="rules">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Nevada, Arizona and California</span><h2>Cross a bridge and the insurance rules change</h2>
+      <p>These are the legal minimums. They’re a starting point, and one bad crash can cost far more.</p></div>
+    <table class="states3"><thead><tr><th>What to know</th><th>Nevada</th><th>Arizona</th><th>California</th></tr></thead><tbody>
+      <tr><th>Injuries, per person</th><td data-l="Nevada">$25,000</td><td data-l="Arizona">$25,000</td><td data-l="California">$30,000</td></tr>
+      <tr><th>Injuries, per crash</th><td data-l="Nevada">$50,000</td><td data-l="Arizona">$50,000</td><td data-l="California">$60,000</td></tr>
+      <tr><th>Property damage</th><td data-l="Nevada">$20,000</td><td data-l="Arizona">$15,000</td><td data-l="California">$15,000</td></tr>
+      <tr><th>Motorcycle helmets</th><td data-l="Nevada">All riders</td><td data-l="Arizona">Riders under 18</td><td data-l="California">All riders</td></tr>
+    </tbody></table>
+    <p class="fine">Checked December 2026. Confirm current rules with the <a href="https://dmv.nv.gov/insurance.htm" target="_blank" rel="noopener">Nevada DMV</a>, the <a href="https://azdfi.gov/consumer/i/auto/minimum-coverage" target="_blank" rel="noopener">Arizona Department of Insurance</a> or the <a href="https://www.dmv.ca.gov/" target="_blank" rel="noopener">California DMV</a>.</p>
+  </div>
+</section>
+
+<section class="sec" id="fun">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Love where you live</span><h2>River favorites, and how to protect the fun</h2>
+      <p>Beaches, burros, petroglyphs and fireworks over the water. Here’s what locals and visitors love, with a quick coverage tip for each.</p></div>
+    <div class="fun" id="fun-list"></div>
+  </div>
+</section>
+
+<section class="sec" id="seasons">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Seasonal tips</span><h2>Driving and insurance tips for every river season</h2>
+      <p>From snowbird season to 110-degree days. Pick a season for driving advice and the coverage questions worth asking.</p></div>
+    <div class="tabs" role="tablist" id="season-tabs"></div>
+    <div id="season-panel" role="tabpanel"></div>
+    <p class="fine">These are general tips, not policy advice. Coverage, deductibles and discounts vary by carrier and policy, so call us to check what yours includes.</p>
+  </div>
+</section>
+
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Why a local agent</span><h2>One call, more than one company</h2></div>
+    <div class="cols">
+      <div class="pt"><h3>Open Saturdays, 10 to 3</h3><p>That’s Arizona time. Call on the weekend, when you're off work and have time to go through your coverage properly.</p></div>
+      <div class="pt"><h3>Compare, don't guess</h3><p>We write for GEICO and for other carriers, so for home, renters and classic cars we can show you more than one option, including for motorcycle, RV and motorhome.</p></div>
+      <div class="pt"><h3>Review it together</h3><p>Have your current policy handy when you call. We'll go through coverage, limits and deductibles with you before you change anything.</p></div>
+      <div class="pt"><h3>Licensed in four states</h3><p>Moving across the river, wintering here or keeping a place in another state? We’re licensed in Nevada, Arizona, California and Texas.</p></div>
+      <div class="pt"><h3>Someone who picks up</h3><p>When you have a question or a claim, you can talk to the agency instead of a general help line.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="local">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">Made for the Laughlin area</span><h2>What’s different about insurance on the river</h2>
+      <p>State lines, serious heat, and more boats and RVs than most towns this size.</p></div>
+    <ul class="local">
+      <li><b>Moving across the river</b><p>A mile can put you in a new state. Your policy needs to match where you live and keep your vehicle, so call us before you change your registration.</p></li>
+      <li><b>No gaps in Nevada</b><p>The Nevada DMV verifies insurance electronically, and a lapse can suspend your registration. We’ll help you line up dates when you switch.</p></li>
+      <li><b>Snowbirds and second homes</b><p>If your home sits empty part of the year, or your RV becomes home for the winter, tell us. Both can change what a policy covers.</p></li>
+      <li><b>Boats, jet skis and trailers</b><p>Watercraft usually need their own policy, and so can the trailer. A home policy often covers very little on the water.</p></li>
+      <li><b>Mobile homes in desert wind</b><p>Roofs, carports, awnings and skirting take the brunt of summer storms. We’ll check how each one is covered.</p></li>
+      <li><b>Flash floods</b><p>Dry washes can fill quickly in monsoon season. Vehicles are generally protected by comprehensive coverage, but homes usually need separate flood insurance.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">How it works</span><h2>Getting a quote takes three steps</h2></div>
+    <ol class="steps">
+      <li><b>Tell us what you need</b><span>Send the form below, or call the office. It takes a few minutes.</span></li>
+      <li><b>We look at your options</b><span>We check what's available from our carriers for your situation and state.</span></li>
+      <li><b>You decide</b><span>We explain the choices. You pick the coverage, or keep what you have.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="quote">
+  <div class="wrap quote">
+    <div>
+      <div class="head" style="margin-bottom:0"><span class="eyebrow">Free quote</span><h2>Request a quote</h2>
+        <p>Tell us what you'd like to insure and how to reach you. We'll follow up during office hours. Please don't include Social Security numbers, payment details or health information.</p></div>
+      <div class="cta" style="margin-top:1.2rem"><a class="btn" href="https://sales.geico.com/?POL_soaCode=55006&amp;POL_sobCode=90548&amp;POL_gfrNameFirst=Brian&amp;POL_gfrNameLast=Creuz&amp;POL_gfrPhoneNum=928-227-9850&amp;POL_gfrPicture=brian-creuz.jpg&amp;GENINFO_currentPageName=entry" target="_blank" rel="noopener">Get an online quote now</a></div>
+      <p style="font-size:.9rem;margin-top:.5rem">Quote GEICO auto, motorcycle, boat or RV online in a few minutes. Your quote stays linked to our office.</p>
+      <div class="contact-card" id="contact" style="margin-top:1.5rem">
+        <h3>Last Rodeo LLC</h3>
+        <ul id="contact-list"></ul>
+        <p class="owner" id="owner-note" hidden>Owner: add your phone, email, address, hours and license numbers in the CONFIG block at the bottom of this file. Each one appears here once you fill it in.</p>
+      </div>
+    </div>
+    <form class="q" id="qform" novalidate>
+      <fieldset>
+        <legend>What would you like to insure?</legend>
+        <div class="checks">
+          <label><input type="checkbox" id="w-auto" name="what" value="Auto"> Auto</label>
+          <label><input type="checkbox" id="w-motorcycle" name="what" value="Motorcycle"> Motorcycle</label>
+          <label><input type="checkbox" id="w-rv" name="what" value="RV"> RV</label>
+          <label><input type="checkbox" id="w-motorhome" name="what" value="Motorhome"> Motorhome</label>
+          <label><input type="checkbox" id="w-boat" name="what" value="Boat or jet ski"> Boat or jet ski</label>
+          <label><input type="checkbox" id="w-classic-car" name="what" value="Classic car"> Classic car</label>
+          <label><input type="checkbox" id="w-homeowners" name="what" value="Homeowners"> Homeowners</label>
+          <label><input type="checkbox" id="w-mobile-home" name="what" value="Mobile home"> Mobile home</label>
+          <label><input type="checkbox" id="w-renters" name="what" value="Renters"> Renters</label>
+          <label><input type="checkbox" id="w-umbrella" name="what" value="Umbrella"> Umbrella</label>
+        </div>
+      </fieldset>
+      <div class="row2">
+        <div class="fld"><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" required></div>
+        <div class="fld"><label for="f-state">State where the property or vehicle is kept</label>
+          <select id="f-state"><option value="NV">Nevada</option><option value="AZ">Arizona</option><option value="CA">California</option><option value="TX">Texas</option><option value="Other">Another state</option></select></div>
+      </div>
+      <div class="row2">
+        <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
+        <div class="fld"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
+      </div>
+      <div class="fld"><label for="f-when">Best time to reach you</label>
+        <select id="f-when"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Saturday, 10 AM to 3 PM Arizona time</option></select></div>
+      <div class="fld"><label for="f-notes">Anything we should know?</label><textarea id="f-notes" placeholder="Current insurer, renewal date, number of vehicles, a move coming up..."></textarea></div>
+      <div hidden><label for="f-website">Leave this blank</label><input id="f-website" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn" type="submit">Send my request</button>
+      <div class="result" id="f-result" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap" style="max-width:820px">
+    <div class="head"><span class="eyebrow">Questions</span><h2>Common questions</h2></div>
+    <details class="faq"><summary>Do you have an office in Laughlin?</summary><p>Our office is in Prescott, Arizona. We’re licensed in Nevada and serve Laughlin and the river towns by phone, email and online quotes, so you can take care of everything from home.</p></details>
+    <details class="faq"><summary>Are you open on weekends?</summary><p>Yes. We’re open every Saturday from 10 AM to 3 PM, and Monday through Friday from 9 AM to 5 PM, Arizona time. In winter Nevada is one hour behind Arizona. In summer the clocks match. We’re closed Sundays.</p></details>
+    <details class="faq"><summary>I live in Arizona and work in Laughlin. Which state do I insure in?</summary><p>Usually the state where your vehicle is registered and kept overnight. We’re licensed on both sides of the river, so call us and we’ll sort it out.</p></details>
+    <details class="faq"><summary>I’m here for the winter. Do I need a Nevada policy?</summary><p>It depends on how long you stay, where your vehicle is registered and what your current insurer allows. Bring us the details and check the Nevada DMV’s residency rules before you change anything.</p></details>
+    <details class="faq"><summary>Is Last Rodeo the same as GEICO?</summary><p>Last Rodeo LLC is a local insurance agency that writes GEICO policies and policies from other carriers. GEICO and our other carriers are separate companies, and each policy is issued by the carrier you choose.</p></details>
+    <details class="faq"><summary>What can you insure?</summary><p>Auto through GEICO. Motorcycle, RV and motorhome through GEICO and partner carriers. Homeowners, mobile home, renters and classic car through partner carriers, including Travelers, Foremost, Assurant and American Modern. We can also write umbrella policies, and you can quote boats online through our GEICO link.</p></details>
+    <details class="faq"><summary>Can I bundle my policies?</summary><p>Often there are discounts for having more than one policy, but they vary by carrier, product and state. We’ll tell you what’s available when we quote.</p></details>
+    <details class="faq"><summary>How much will I pay?</summary><p>It depends on your vehicles, home, driving and claims history, location, coverage limits and the carrier. We can’t give a price before we’ve looked at your details.</p></details>
+    <details class="faq"><summary>Do I have to switch from my current insurer?</summary><p>No. You can ask for a quote or a policy review with no commitment, and keep what you have.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b id="ft-name">Last Rodeo LLC</b> · GEICO Exclusive Agent · Office: 1046 Willow Creek Road, Prescott, AZ 86301 · Serving Laughlin, Bullhead City, Fort Mohave, Mohave Valley, Needles, Golden Valley, Searchlight, Cal-Nev-Ari · Licensed insurance agency in NV, AZ, CA and TX. In northern Arizona? Visit our <a href="https://prescottinsuranceagent.com/" style="color:inherit">Prescott</a> and <a href="https://flagstaffhomeinsurance.com/" style="color:inherit">Flagstaff</a> sites.</p>
+    <p id="ft-lic" hidden></p>
+    <p>GEICO, Travelers, Foremost, Assurant and American Modern are separate companies and trademarks of their respective owners. This site is not a policy, an offer of coverage or a guarantee of rates. Coverage, discounts and eligibility vary by carrier and state and are subject to underwriting and availability. Insurance is sold only in states where Last Rodeo LLC is licensed.</p>
+    <p>Don't send Social Security numbers, payment information or health information through this site.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== CONFIG: fill these in. Anything left empty is hidden from visitors. ===== */
+var CONFIG = {
+  phone: "(928) 227-9850",   // e.g. "(928) 555-0123"
+  email: "prescott@geico.com",   // e.g. "flagstaff@yourdomain.com"
+  address: "1046 Willow Creek Road, Prescott, AZ 86301",          // street address of the office, if visitors can come in
+  hours: "Mon–Fri 9:00 AM to 5:00 PM · Sat 10:00 AM to 3:00 PM (Arizona time)",            // e.g. "Mon–Fri 9:00 AM–5:00 PM"
+  licenses: "California license #4160753",         // e.g. "Arizona agency license #____ · CA #____ · NV #____ · TX #____"
+  formEndpoint: "https://script.google.com/macros/s/AKfycbzUtPKxlnz8PAHuM3ERV1k-InR0qJrgkAJNLfpXJIxwh_dyCPS2tFGLQCgxglwzvAypfA/exec"      // Google Apps Script that emails each request to prescott@geico.com
+};
+/* ======================================================================== */
+
+(function () {
+  'use strict';
+  function $(s) { return document.querySelector(s); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var digits = CONFIG.phone.replace(/\D/g, '');
+
+  /* contact details */
+  var li = [];
+  if (CONFIG.phone) li.push('<li><b>Call:</b> <a href="tel:+1' + digits.slice(-10) + '">' + esc(CONFIG.phone) + '</a></li>');
+  if (CONFIG.email) li.push('<li><b>Email:</b> ' + esc(CONFIG.email) + '</li>');
+  if (CONFIG.address) li.push('<li><b>Office:</b> ' + esc(CONFIG.address) + '</li>');
+  if (CONFIG.hours) li.push('<li><b>Hours:</b> ' + esc(CONFIG.hours) + '</li>');
+  li.push('<li><b>Serving:</b> Laughlin, Bullhead City, Fort Mohave, Mohave Valley, Needles, Golden Valley, Searchlight and Cal-Nev-Ari, by phone and online</li>');
+  $('#contact-list').innerHTML = li.join('');
+  if (!CONFIG.phone && !CONFIG.email) $('#owner-note').hidden = false;
+  if (CONFIG.phone) { var t = $('#phone-top'); t.hidden = false; t.textContent = 'Call ' + CONFIG.phone; t.href = 'tel:+1' + digits.slice(-10); }
+  if (CONFIG.licenses) { var l = $('#ft-lic'); l.hidden = false; l.textContent = CONFIG.licenses; }
+
+  /* quote form */
+  var form = $('#qform');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var err = $('#f-err'), out = $('#f-result');
+    var what = Array.prototype.map.call(form.querySelectorAll('input[name=what]:checked'), function (c) { return c.value; });
+    var name = $('#f-name').value.trim(), phone = $('#f-phone').value.trim(), email = $('#f-email').value.trim();
+    var state = $('#f-state').value;
+    var btn = form.querySelector('button[type=submit]');
+    function say(m, el) { if (m) err.textContent = m; (el || err).scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    err.textContent = ''; out.hidden = true;
+    if (!what.length) { say('Choose at least one thing to insure.'); return; }
+    if (!name) { say('Enter your name.'); $('#f-name').focus(); return; }
+    if (!phone && !email) { say('Enter a phone number or an email so we can reach you.'); $('#f-phone').focus(); return; }
+    if (email && !/^\S+@\S+\.\S+$/.test(email)) { say('That email address does not look right.'); $('#f-email').focus(); return; }
+    if (state === 'Other') { say('We are licensed in Arizona, California, Nevada and Texas, so we cannot quote other states.'); return; }
+    var summary = ['Quote request from the Laughlin website', 'Name: ' + name, 'Phone: ' + (phone || '-'), 'Email: ' + (email || '-'), 'State: ' + state,
+      'Insure: ' + what.join(', '), 'Best time: ' + $('#f-when').value, 'Notes: ' + ($('#f-notes').value.trim() || '-')].join('\n');
+
+    function showManual() {
+      var contact = CONFIG.phone ? 'Please call us at ' + esc(CONFIG.phone) + (CONFIG.email ? ' or email ' + esc(CONFIG.email) : '') + ' and we will take it from there.' : 'Online requests are not switched on yet. Please contact the office directly.';
+      out.innerHTML = '<strong>Your request has not been sent.</strong><p>' + contact + ' Tap Email this request to send it from your email app, or copy the details below.</p><pre id="f-pre">' + esc(summary) + '</pre><div class="cta">' + (CONFIG.email ? '<a class="btn" href="mailto:' + esc(CONFIG.email) + '?subject=' + encodeURIComponent('Quote request: ' + name) + '&body=' + encodeURIComponent(summary) + '">Email this request</a>' : '') + '<button type="button" class="btn line" id="f-copy">Copy details</button></div>';
+      out.hidden = false; btn.disabled = false; btn.textContent = 'Send my request'; say('', out);
+      $('#f-copy').addEventListener('click', function () {
+        var b = this;
+        function ok() { b.textContent = 'Copied'; }
+        try { navigator.clipboard.writeText(summary).then(ok, function () { sel(); }); } catch (x) { sel(); }
+        function sel() { var r = document.createRange(); r.selectNodeContents($('#f-pre')); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected: copy it now'; }
+      });
+    }
+    if (!CONFIG.formEndpoint) { showManual(); return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(CONFIG.formEndpoint, { method: 'POST', headers: /script\.google\.com/.test(CONFIG.formEndpoint) ? { 'Content-Type': 'text/plain;charset=utf-8' } : { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ site: 'Laughlin', website: $('#f-website').value, _subject: 'Laughlin quote request: ' + name + ' (' + what.join(', ') + ')', _template: 'table', name: name, phone: phone, email: email, state: state, insure: what.join(', '), best_time: $('#f-when').value, notes: $('#f-notes').value.trim(), message: summary }) })
+      .then(function (r) { if (!r.ok) throw new Error('bad'); return r.json().catch(function () { return {}; }); })
+      .then(function (j) { if (j && (j.success === false || j.success === 'false')) throw new Error('not sent'); out.innerHTML = '<strong>Thank you, ' + esc(name) + '.</strong><p>We received your request and will follow up during office hours.</p>'; out.hidden = false; form.reset(); btn.disabled = false; btn.textContent = 'Send my request'; say('', out); })
+      .catch(showManual);
+  });
+})();
+
+
+/* ===== Live Laughlin weather from the National Weather Service ===== */
+(function () {
+  'use strict';
+  var LAT = 35.1678, LON = -114.573;
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  var body = document.getElementById('wx-body');
+  document.getElementById('wx-date').textContent = new Date().toLocaleDateString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'long', month: 'long', day: 'numeric' });
+  function get(u) { return fetch(u, { headers: { Accept: 'application/geo+json' } }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  var alerts = get('https://api.weather.gov/alerts/active?point=' + LAT + ',' + LON).then(function (j) { return j.features || []; }).catch(function () { return []; });
+  get('https://api.weather.gov/points/' + LAT + ',' + LON)
+    .then(function (pt) { return get(pt.properties.forecast); })
+    .then(function (fc) {
+      var P = fc.properties.periods || [];
+      return alerts.then(function (al) {
+        if (!P.length) throw new Error('empty');
+        var now = P[0], next = P.slice(1, 4);
+        var text = P.slice(0, 4).map(function (p) { return p.shortForecast + ' ' + p.detailedForecast; }).join(' ').toLowerCase();
+        var tip = '';
+        if (/thunder|flash flood|heavy rain/.test(text)) tip = 'Storms in the forecast. Never drive into a flooded road or wash.';
+        else if (P.slice(0, 3).some(function (p) { return p.temperature >= 105; })) tip = 'Extreme heat ahead. Carry extra water, check your tires, and never leave kids or pets in a parked car.';
+        else if (/gust|blowing dust|windy/.test(text)) tip = 'Windy days are tough on RVs, trailers and boats. Slow down on US 95 and State Route 163.';
+        body.innerHTML =
+          al.slice(0, 2).map(function (a) { return '<p class="wx-alert">⚠ ' + esc(a.properties.event) + (a.properties.ends ? ' until ' + esc(new Date(a.properties.ends).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short', hour: 'numeric' })) : '') + '</p>'; }).join('') +
+          '<div class="wx-now"><b>' + esc(now.temperature) + '°</b><span>' + esc(now.name) + '<br>' + esc(now.shortForecast) + '</span></div>' +
+          '<ul class="wx-next">' + next.map(function (p) { return '<li><b>' + esc(p.temperature) + '°</b>' + esc(p.name) + ': ' + esc(p.shortForecast) + '</li>'; }).join('') + '</ul>' +
+          (tip ? '<p class="wx-tip">' + tip + '</p>' : '');
+      });
+    })
+    .catch(function () {
+      body.innerHTML = '<p class="wx-note">The live forecast couldn’t load right now. Tap below for the latest from the National Weather Service, and check <a href="https://www.nvroads.com" target="_blank" rel="noopener" style="color:inherit">nvroads.com</a> for road conditions.</p>';
+    });
+})();
+
+/* ===== Weekend hours and open-now status (Arizona time, no daylight saving) ===== */
+(function () {
+  'use strict';
+  var HOURS = [null, [9, 17], [9, 17], [9, 17], [9, 17], [9, 17], [10, 15]]; // Sun..Sat
+  var NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  function fmt(h) { return (h % 12 || 12) + (h < 12 ? ' AM' : ' PM'); }
+  var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/Phoenix', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), hr = (+p.hour % 24) + (+p.minute) / 60;
+  var order = [1, 2, 3, 4, 5, 6, 0];
+  document.getElementById('week').innerHTML = order.map(function (d) {
+    var h = HOURS[d], cls = (d === 6 ? 'sat ' : '') + (h ? '' : 'closed ') + (d === day ? 'today' : '');
+    return '<li class="' + cls.trim() + '"><span>' + NAMES[d] + (d === day ? ' (today)' : '') + '</span><span>' + (h ? fmt(h[0]) + ' – ' + fmt(h[1]) : 'Closed') + '</span></li>';
+  }).join('');
+  var st = document.getElementById('status'), txt;
+  var h = HOURS[day];
+  if (h && hr >= h[0] && hr < h[1]) { st.classList.add('on'); txt = 'Open now until ' + fmt(h[1]) + ' Arizona time' + (day === 6 ? '. Yes, on a Saturday!' : ''); }
+  else {
+    var d = day, i = 0, next = null;
+    if (h && hr < h[0]) next = { d: day, t: h[0] };
+    while (!next && i < 7) { d = (d + 1) % 7; i++; if (HOURS[d]) next = { d: d, t: HOURS[d][0] }; }
+    txt = 'Closed now. Opens ' + (next.d === day ? 'today' : next.d === (day + 1) % 7 ? 'tomorrow' : NAMES[next.d]) + ' at ' + fmt(next.t) + ' Arizona time' + (day >= 1 && day <= 5 ? '. Open Saturday 10 to 3.' : '');
+  }
+  st.querySelector('span').textContent = txt;
+  /* Arizona does not change clocks; Nevada does. Work out today's difference. */
+  function hourIn(z) { return +new Intl.DateTimeFormat('en-US', { timeZone: z, hour: 'numeric', hourCycle: 'h23' }).format(new Date()); }
+  var gap = (hourIn('America/Phoenix') - hourIn('America/Los_Angeles') + 24) % 24;
+  document.getElementById('tz-note').textContent = gap ? 'Our hours are Arizona time. Nevada is an hour behind right now, so in Laughlin that’s Saturday 9 to 2 and weekdays 8 to 4.' : 'Our hours are Arizona time, which matches Nevada time right now.';
+  if (typeof CONFIG !== 'undefined' && CONFIG.phone) {
+    var tel = 'tel:+1' + CONFIG.phone.replace(/\D/g, '').slice(-10);
+    ['satbar-call', 'weekend-call'].forEach(function (id) { var a = document.getElementById(id); a.href = tel; });
+    document.getElementById('weekend-call').textContent = 'Call ' + CONFIG.phone;
+    document.getElementById('satbar-call').textContent = 'Call ' + CONFIG.phone;
+  }
+})();
+
+/* ===== Local favorites and seasonal tips ===== */
+(function () {
+  'use strict';
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function bg(c) { return '<rect width="360" height="200" fill="' + c + '"/>'; }
+  function hills(c, y) { return '<path d="M0 ' + y + ' L45 ' + (y - 34) + ' L80 ' + (y - 16) + ' L130 ' + (y - 58) + ' L175 ' + (y - 22) + ' L220 ' + (y - 46) + ' L270 ' + (y - 12) + ' L315 ' + (y - 40) + ' L360 ' + (y - 14) + ' V200 H0Z" fill="' + c + '"/>'; }
+  function palm(x, y, k) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')"><path d="M-3 0 Q2 -40 -1 -72 L4 -72 Q7 -40 4 0Z" fill="#7a5230"/><g fill="none" stroke="#2f7a55" stroke-width="7" stroke-linecap="round"><path d="M1 -72 Q-20 -92 -36 -70"/><path d="M1 -72 Q-14 -102 -30 -96"/><path d="M1 -72 Q22 -92 38 -70"/><path d="M1 -72 Q16 -102 32 -96"/></g></g>'; }
+  function tower(x, y, w, h, c, lit) { var s = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '"/>'; for (var r = y + 9; r < y + h - 8; r += 13) for (var q = x + 7; q < x + w - 6; q += 12) s += '<rect x="' + q + '" y="' + r + '" width="6" height="6" fill="' + lit + '"/>'; return s; }
+  function rock(x, y, k) { return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')"><path d="M-62 30 L-50 -20 L-20 -44 L14 -36 L44 -8 L62 30Z" fill="#a65f3c"/><path d="M-20 -44 L14 -36 L6 30 L-34 30Z" fill="#bd7449"/></g>'; }
+  function burst(x, y, r, c) { var s = ''; for (var i = 0; i < 12; i++) { var a = i * Math.PI / 6; s += '<path d="M' + (x + Math.cos(a) * r * .3).toFixed(1) + ' ' + (y + Math.sin(a) * r * .3).toFixed(1) + ' L' + (x + Math.cos(a) * r).toFixed(1) + ' ' + (y + Math.sin(a) * r).toFixed(1) + '"/>'; } return '<g stroke="' + c + '" stroke-width="3" stroke-linecap="round">' + s + '</g>'; }
+  function each(a, f) { return a.map(f).join(''); }
+  var ART = {
+    walk: bg('#f7c58b') + hills('#c47a52', 130) + tower(40, 50, 56, 90, '#8f4d3a', '#ffe2a8') + tower(110, 76, 46, 64, '#b0654a', '#ffe2a8') + tower(262, 60, 60, 80, '#7d4236', '#ffe2a8') + palm(190, 144, .8) + palm(232, 146, .65) + '<rect y="140" width="360" height="12" fill="#ead6b5"/><rect y="152" width="360" height="48" fill="#1f7f8c"/><path d="M30 168 h50 M130 180 h70 M250 166 h60" stroke="#8fd0d2" stroke-width="3"/>',
+    beach: bg('#bfe5ee') + hills('#cf9468', 104) + '<rect y="104" width="360" height="62" fill="#258b98"/><path d="M0 166 Q120 148 360 170 V200 H0Z" fill="#edd3a2"/><path d="M150 134 l46 -14 l34 10 l12 10 q-46 10 -92 -6z" fill="#e2572f"/><path d="M206 122 l-8 -16" stroke="#17343b" stroke-width="4"/><circle cx="188" cy="94" r="8" fill="#17343b"/><path d="M187 102 l-7 22 h18" stroke="#f2a541" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M148 142 q-40 2 -62 -12" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>' + palm(46, 178, .9),
+    petro: bg('#f3cf9d') + rock(180, 150, 2.7) + '<g stroke="#f7dcb6" stroke-width="4" fill="none" stroke-linecap="round"><circle cx="150" cy="104" r="13"/><circle cx="150" cy="104" r="5"/><path d="M186 82 h34 v24 h-22 v-12 h10"/><path d="M196 142 h30 M202 142 v14 M220 142 v14 M226 142 l8 -10 M234 132 q-10 -10 -14 0"/><path d="M130 140 q10 -12 20 0 t20 0"/></g><path d="M0 184 H360 V200 H0Z" fill="#c98f5b"/>',
+    pass: bg('#a8d8e6') + hills('#a9674a', 120) + '<path d="M0 142 Q180 112 360 146 V200 H0Z" fill="#dcb27a"/><path d="M140 200 Q210 172 176 152 Q160 142 196 130" stroke="#f5e3c0" stroke-width="13" fill="none"/>' + each([[70, 172, 1.1], [286, 170, .95]], function (p) { return '<g transform="translate(' + p[0] + ' ' + p[1] + ') scale(' + p[2] + ')"><rect x="-4" y="-8" width="8" height="14" fill="#6b4527"/><path d="M0 -74 C30 -56 36 -26 26 -6 H-26 C-36 -26 -30 -56 0 -74Z" fill="#3b7153"/><circle cx="-10" cy="-30" r="5" fill="#e2572f"/><circle cx="12" cy="-22" r="5" fill="#ffd36b"/><circle cx="2" cy="-50" r="5" fill="#fff3da"/></g>'; }),
+    mohave: bg('#cdeaf2') + hills('#b8714e', 112) + '<rect y="106" width="360" height="94" fill="#1c7787"/>' + rock(30, 120, .9) + rock(338, 118, .8) + '<path d="M120 142 H250 L232 164 H136Z" fill="#fff8ec"/><path d="M150 142 L162 124 H206 L216 142Z" fill="#17343b"/><path d="M150 118 H220" stroke="#e2572f" stroke-width="6"/><path d="M158 118 V130 M212 118 V130" stroke="#8a9aa0" stroke-width="3"/><path d="M70 174 h70 M220 182 h80" stroke="#7cc6cb" stroke-width="3"/>',
+    oatman: bg('#9ed3e4') + hills('#ad6b4d', 100) + '<rect x="0" y="76" width="96" height="124" fill="#b4623d"/><rect x="96" y="60" width="104" height="140" fill="#d0a06a"/><rect x="200" y="84" width="82" height="116" fill="#8f4a33"/><rect x="108" y="74" width="80" height="22" fill="#17343b"/><text x="148" y="91" text-anchor="middle" font-family="Bree Serif, Georgia, serif" font-size="15" fill="#f8cf8e">MINING CO</text>' + each([16, 56, 112, 160, 214, 248], function (x) { return '<rect x="' + x + '" y="112" width="20" height="32" fill="#f8e6bf"/>'; }) + '<rect y="178" width="360" height="22" fill="#dcbb88"/><g fill="#7c6a5c"><ellipse cx="286" cy="144" rx="31" ry="16"/><path d="M262 148 h8 v36 h-8z M300 148 h8 v36 h-8z M274 150 h7 v34 h-7z M291 150 h7 v34 h-7z"/><path d="M306 142 L322 110 L346 122 L340 132 L326 130 L316 152Z"/><path d="M322 114 L314 90 L328 108Z M330 112 L334 88 L338 114Z"/></g>',
+    fire: bg('#0b2530') + burst(100, 56, 40, '#ffb35c') + burst(216, 44, 32, '#7fd6d8') + burst(296, 72, 30, '#ff8560') + tower(20, 98, 60, 50, '#173e4a', '#ffd36b') + tower(236, 106, 74, 42, '#173e4a', '#ffd36b') + tower(140, 116, 44, 32, '#1b4854', '#ffd36b') + '<rect y="148" width="360" height="52" fill="#0f4a58"/><path d="M80 164 h40 M200 172 h34 M280 164 h34" stroke="#ffb35c" stroke-width="3" opacity=".8"/>',
+    bridge: bg('#f9d6a5') + '<circle cx="286" cy="52" r="24" fill="#fff3d3"/>' + hills('#bf7550', 120) + '<rect y="134" width="360" height="66" fill="#1f7f8c"/><rect y="104" width="360" height="13" fill="#e9dcc4"/><path d="M0 98 H360" stroke="#7b6a58" stroke-width="3"/>' + each([60, 140, 220, 300], function (x) { return '<rect x="' + (x - 7) + '" y="117" width="14" height="44" fill="#cdbb9b"/>'; }) + '<rect x="150" y="84" width="42" height="14" rx="4" fill="#e2572f"/><path d="M158 84 l7 -11 h18 l6 11z" fill="#17343b"/><circle cx="160" cy="99" r="5" fill="#17343b"/><circle cx="183" cy="99" r="5" fill="#17343b"/>',
+    heat: bg('#f7a85a') + '<circle cx="180" cy="70" r="42" fill="#fff0c2"/><circle cx="180" cy="70" r="58" fill="none" stroke="#ffe1a0" stroke-width="5" stroke-dasharray="4 14"/>' + hills('#b0583a', 146) + '<path d="M0 158 H360 V200 H0Z" fill="#7d4436"/><path d="M160 200 L176 158 H186 L204 200Z" fill="#3a3432"/><path d="M181 162 V198" stroke="#ffd36b" stroke-width="2" stroke-dasharray="7 6"/>',
+    rv: bg('#b9e0ec') + hills('#c08261', 120) + '<rect y="150" width="360" height="50" fill="#e4c290"/><rect x="96" y="80" width="160" height="72" rx="9" fill="#fff8ec"/><path d="M256 100 H284 L300 126 V152 H256Z" fill="#fff8ec"/><path d="M262 106 H281 L291 126 H262Z" fill="#17343b"/><path d="M96 122 H298" stroke="#e2572f" stroke-width="8"/><rect x="112" y="92" width="32" height="20" fill="#17343b"/><rect x="198" y="92" width="32" height="20" fill="#17343b"/><circle cx="134" cy="156" r="14" fill="#2c2c2c"/><circle cx="268" cy="156" r="14" fill="#2c2c2c"/><path d="M96 84 L48 98 V150" stroke="#e2572f" stroke-width="5" fill="none"/>' + palm(330, 166, .9)
+  };
+  var FUN = [
+    { a: 'walk', t: 'Stroll the Laughlin Riverwalk', d: 'The paved walk along the Colorado links the riverfront resorts, with water taxis and tour boats going by below.', tip: 'Parked in a casino garage or lot? A dent from an unknown driver is usually a collision claim, so know that deductible.' },
+    { a: 'beach', t: 'Cool off at Big Bend of the Colorado', d: 'The state recreation area has sandy river beaches, a boat launch, trails and an RV campground just south of the resorts.', tip: 'Boats and jet skis usually need their own policy. You can quote boats with our GEICO online quote link.' },
+    { a: 'petro', t: 'See the petroglyphs in Grapevine Canyon', d: 'Hundreds of ancient carvings cover the boulders at the canyon mouth, a short walk from the trailhead. Look, but never touch.', tip: 'Leaving your car at a trailhead? Keep valuables out of sight. Theft of the car or its parts is usually a comprehensive claim.' },
+    { a: 'pass', t: 'Drive Christmas Tree Pass', d: 'A gravel road winds through the Newberry Mountains, where passers-by hang ornaments on the junipers and pines.', tip: 'Gravel means chips and flats. Ask about glass coverage and roadside assistance before you go.' },
+    { a: 'mohave', t: 'Spend a day on Lake Mohave', d: 'Above Davis Dam, the lake opens up into quiet coves and beaches for boating, fishing and swimming.', tip: 'Towing the boat? Your auto liability often extends to the trailer, but damage to the trailer itself may not be covered.' },
+    { a: 'oatman', t: 'Meet the burros in Oatman', d: 'The old mining town on Historic Route 66 is a favorite ride from the river, with wild burros wandering the main street.', tip: 'Riding over on a motorcycle? Ask whether your saddlebags, chrome and other accessories are covered.' },
+    { a: 'fire', t: 'Watch Rockets Over the River', d: 'The Fourth of July fireworks light up the Colorado each year, free to watch from the Riverwalk or the Arizona shore.', tip: 'Making a night of it? Plan a sober ride home. One DUI can raise insurance costs for years.' },
+    { a: 'bridge', t: 'Cross the river two ways', d: 'Silver Copper Crossing opened in 2024, eight miles south of the Laughlin Bridge, with a path for walkers and cyclists.', tip: 'Live on one side and work on the other? Tell us your real commute so your policy is rated correctly.' }
+  ];
+  document.getElementById('fun-list').innerHTML = FUN.map(function (f) {
+    return '<article class="spot"><svg viewBox="0 0 360 200" role="img" aria-label="' + esc(f.t) + '">' + ART[f.a] + '</svg><div><h3>' + esc(f.t) + '</h3><p>' + esc(f.d) + '</p><p class="tip"><b>Coverage tip:</b> ' + esc(f.tip) + '</p></div></article>';
+  }).join('');
+
+  var SEASONS = [
+    { id: 'winter', n: 'Winter', m: 'Dec to Feb', months: [11, 0, 1], a: 'rv', blurb: 'Mild days in the 60s bring snowbirds, RVs and motorhomes to the river. It’s the busiest time to be on the road here.',
+      drive: ['More RVs and trailers are on Casino Drive and Highway 95. Give them room to turn and to stop.', 'Headed to Flagstaff, Kingman or over I-40? You can leave sunshine here and hit snow and ice a couple of hours later. Check az511.gov first.', 'State Route 163 is a long downhill into Laughlin. Use a low gear so your brakes stay cool, especially in a motorhome.', 'Going up to Las Vegas on US 95? Check nvroads.com for closures and construction.'],
+      ins: ['Here for the season? Tell your insurer where your vehicle or RV is really kept.', 'Living in your motorhome for months at a time? Ask about full-timer coverage, which goes further than a vacation policy.', 'If your home up north sits empty, check what your policy says about vacant homes and frozen pipes.', 'Moving here for good? You’ll need a policy written for your new state. We can help with Nevada, Arizona and California.'] },
+    { id: 'spring', n: 'Spring', m: 'Mar to May', months: [2, 3, 4], a: 'mohave', blurb: 'Warm, breezy and perfect for riding and boating. Wind is the thing to watch.',
+      drive: ['Gusty wind can push RVs, trailers and motorcycles on US 95 and State Route 163. Slow down and keep both hands on the wheel.', 'If blowing dust cuts visibility, pull well off the road, stop, and turn your lights off with your foot off the brake.', 'More motorcycles are out. Look twice before turning left on Casino Drive.', 'Nevada and California require helmets for all riders. Arizona requires them for riders under 18.'],
+      ins: ['Make sure your motorcycle policy is active before your first long ride.', 'Get the boat or jet ski insured before launch day, not after.', 'Ask whether your RV policy covers awnings, which are easy for spring wind to damage.', 'Check your uninsured motorist coverage. It protects you when the other driver has little or no insurance.'] },
+    { id: 'summer', n: 'Summer', m: 'Jun to Sep', months: [5, 6, 7, 8], a: 'heat', blurb: 'Nevada’s record high, 125°F, was set in Laughlin in June 1994. Expect extreme heat, then monsoon storms.',
+      drive: ['Never leave children or pets in a parked car, even for a minute.', 'Heat is hard on batteries and tires. Check tire pressure when cold, and look for cracks before you tow.', 'Carry extra water. A breakdown on US 95 or State Route 68 in July is an emergency.', 'Never drive into a flooded wash or road. Storms miles away can send water across dry desert.'],
+      ins: ['Add roadside assistance before summer. A tow from the open desert is a long one.', 'Standard home and mobile home policies usually don’t cover flooding. Flood policies often have a 30-day wait, so ask early.', 'A blown tire is usually wear and tear, but the damage it does to your RV may be covered. Ask us to check.', 'Ask how your mobile home policy treats wind damage to the roof, carport and skirting.'] },
+    { id: 'fall', n: 'Fall', m: 'Oct to Nov', months: [9, 10], a: 'pass', blurb: 'The heat breaks, visitors return, and it’s a great time to get outside and look over your policies.',
+      drive: ['Burros and bighorn sheep can step onto roads around Oatman, State Route 68 and the Newberry Mountains. Slow down at dusk.', 'If an animal steps out, brake firmly and stay in your lane.', 'After a long summer, have your battery, tires and wiper blades checked.', 'The seasonal visitors are back. Allow extra time on both bridges.'],
+      ins: ['Hitting an animal is generally covered under comprehensive, not collision. Check that you have it.', 'Putting the boat away? Ask about lay-up options, and keep coverage for theft and fire.', 'Before you store a classic car, check that its agreed value is still right.', 'Do a yearly review before the holidays, especially if you moved, married or bought a vehicle.'] }
+  ];
+  var now = new Date().getMonth(), cur = SEASONS.filter(function (s) { return s.months.indexOf(now) > -1; })[0] || SEASONS[0];
+  var tabs = document.getElementById('season-tabs'), panel = document.getElementById('season-panel');
+  function show(id) {
+    var s = SEASONS.filter(function (x) { return x.id === id; })[0];
+    tabs.innerHTML = SEASONS.map(function (x) { return '<button type="button" role="tab" id="tab-' + x.id + '" aria-selected="' + (x.id === id) + '" data-s="' + x.id + '">' + esc(x.n) + ' <small>' + esc(x.m) + (x.id === cur.id ? ' · now' : '') + '</small></button>'; }).join('');
+    panel.innerHTML = '<div class="season"><div class="pic"><svg viewBox="0 0 360 200" aria-hidden="true">' + ART[s.a] + '</svg><p>' + esc(s.blurb) + '</p></div>' +
+      '<div class="tipcol"><h3>On the road</h3><ul>' + s.drive.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="tipcol"><h3>Coverage to check</h3><ul>' + s.ins.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div></div>';
+  }
+  tabs.addEventListener('click', function (e) { var b = e.target.closest('[data-s]'); if (b) { show(b.dataset.s); document.getElementById('tab-' + b.dataset.s).focus(); } });
+  show(cur.id);
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
